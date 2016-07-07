@@ -1,11 +1,12 @@
 Welcome to the Automatic-Theme-evaluation-from-videos wiki!
 
-Date: 30-05-16 and 31-05-16
+This project aims to evaluate videos submitted during competition automatically,using concepts of image and sound processing.
 
-Installed matlab and studied basic functionality.
+Tools used: Matlab/Octave.
 
-Learnt basic concepts from mathworks website and youtube. Rest other things were majorly googled and answers were found with help of online community.
+Theme Evaluated:
+Puzzle Solver 1(GLCD display)
 
-Links
-Mathworks: http://in.mathworks.com/support/learn-with-matlab-tutorials.html 
-Youtube : https://www.youtube.com/watch?v=pj4KKLUMIAg
+Deliverables:
+
+Automatic evaluation of simple line follower robot as well as puzzle solver theme
