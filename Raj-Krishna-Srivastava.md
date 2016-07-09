@@ -16,4 +16,6 @@
 ### JUNE 02,2016
 ### JUNE 01,2016
 ### MAY 31,2016
+1.Installed octave and studied basic functionality.
 ### MAY 30,2016
+1.Installed matlab and studied basic functionality.
