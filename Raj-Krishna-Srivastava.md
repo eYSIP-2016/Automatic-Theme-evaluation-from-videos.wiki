@@ -15,6 +15,8 @@
 ### JUNE 03,2016
 ### JUNE 02,2016
 ### JUNE 01,2016
+1.Understood provided code for homography.
+2.Studied mean shift Algorithm.
 ### MAY 31,2016
 1.Installed octave and studied basic functionality.
 ### MAY 30,2016
