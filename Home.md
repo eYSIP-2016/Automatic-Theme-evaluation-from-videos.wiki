@@ -1,6 +1,6 @@
 Welcome to the Automatic-Theme-evaluation-from-videos wiki!
 
-This project aims to evaluate videos submitted during competition automatically,using concepts of image and sound processing.
+This project aims to evaluate videos submitted during eYantra competition automatically,using concepts of image and sound processing.
 
 Tools used: Matlab/Octave.
 
