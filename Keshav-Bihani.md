@@ -14,6 +14,7 @@
 ### JUNE 04,2016
 ### JUNE 03,2016
 ### JUNE 02,2016
+1.Next issue was that after thresholding the image the exterior was not smooth no matter how much erosion and dilation I did. Hence we needed some technique to find out coordinates of four corners of arena. So I tried using harris corner detection.
 ### JUNE 01,2016
 1.Studied different types of images and different colour spaces used in representing them. Identified that regularly used color spaces were RGB,HSV, Lab(Gaussian) i.e Additive and so on. Knowledge of this was required in order to isolate the arena in the image which was white in color.
 2.Tried to threshold the image using HSV color space and it did not yield required result as it would yield for different colours since white does not have a specific hue or saturation value. 
