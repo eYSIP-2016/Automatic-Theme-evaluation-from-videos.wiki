@@ -15,6 +15,9 @@
 ### JUNE 03,2016
 ### JUNE 02,2016
 ### JUNE 01,2016
+1.Studied different types of images and different colour spaces used in representing them. Identified that regularly used color spaces were RGB,HSV, Lab(Gaussian) i.e Additive and so on. Knowledge of this was required in order to isolate the arena in the image which was white in color.
+2.Tried to threshold the image using HSV color space and it did not yield required result as it would yield for different colours since white does not have a specific hue or saturation value. 
+3.Tried using Gaussian LAB color space but this shows the degree of variation from red to yellow and yellow to green. So thresholding just white difficult. 
 ### MAY 31,2016
 1.3.Learnt basics of matlab and octave.
 ### MAY 30,2016
