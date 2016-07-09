@@ -16,4 +16,8 @@
 ### JUNE 02,2016
 ### JUNE 01,2016
 ### MAY 31,2016
+1.3.Learnt basics of matlab and octave.
 ### MAY 30,2016
+1.Installed matlab.
+2.Installed octave.
+3.Learnt basics.
