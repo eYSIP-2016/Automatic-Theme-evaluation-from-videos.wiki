@@ -1,4 +1,7 @@
-### JUNE 18,2016
+### JUNE 21,2016
+1. Detection of numbers using OCR.
+2. Led detection via hue values, rgb values.
+3. Study other techniques to do the same.
 
 ### JUNE 17,2016
 Trying to find equations of line from arena itself was very challenging sine some of the lines in arena were not visible due to reflections. Hence decided to extract path (black lines) from the input image and map it to homographed image.
