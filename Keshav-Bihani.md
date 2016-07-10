@@ -1,9 +1,8 @@
 ### JUNE 18,2016
-### JUNE 17,2016
-### JUNE 16,2016
+Started working on audio processing. Seperating audio from video files is bit of task. But audioread function reads it audio directly without having to seperate them. Moreover learnt about basics of audio processing, Time and frequency domain and their conversion procedure.
+  
 ### JUNE 15,2016
-### JUNE 14,2016
-### JUNE 13,2016
+Worked on OpenCV and python. It has inbuilt functions for mean shift and homography. It is much easier to implement and work upon.
 
 ### JUNE 12,2016
 Made Progress presentation.
