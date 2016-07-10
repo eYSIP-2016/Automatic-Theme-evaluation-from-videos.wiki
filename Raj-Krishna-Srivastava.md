@@ -10,7 +10,7 @@
 ### JUNE 09,2016
 ### JUNE 08,2016
 ### JUNE 07,2016
-### JUNE 05,2016
+### JUNE 06,2016
 Implemented mean shift algorithm on my own to identify the robot and track it.Mean Shift Algorithm tracks objects on the basis of the feature of an object. Features can be intensity, color, gradient, etc. In the initial frame the object is chosen. Now the histogram is obtained and we come up with a PDF from this histogram. Histogram basically gives the frequency of each of the pixel value. In the next frame we obtain the PDF of the same region and if the object has moved the PDF will not be exactly same. Now we use the Bhattacharyya Coefficient to check the similarity between the two PDFs any try to maximize the Bhattacharya Coefficient .Here we use mean shift which iteratively shifts the center of our ROI toward increasing Bhattacharya Coefficient until it reaches the maximum value. 
 
 ### JUNE 04,2016
