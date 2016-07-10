@@ -9,8 +9,20 @@
 ### JUNE 10,2016
 ### JUNE 09,2016
 ### JUNE 08,2016
+
 ### JUNE 07,2016
-### JUNE 05,2016
+Still working on concepts of homography and mean shift.
+
+### JUNE 06,2016
+After having tried all different methods for corner detection, came up with the idea of putting markers and identifying those markers(via thresholding). 
+Moreover am understing the basic logic behind homography as well as mean shift. The references of the source are as follows:
+
+[Research paper on mean shift](http://comaniciu.net/Papers/MsTracking.pdf)
+
+[Homography PDF](https://drive.google.com/folderview?id=0B9xohWbebMN3RkZpWThYdHlvVXM&usp=sharing_eid&ts=574fd4a0)
+
+[UCF Computer Vision Video Lectures](https://www.youtube.com/watch?v=M8B3RZVqgOo)
+
 ### JUNE 04,2016
 Tried out different approaches to corner detection as specified on this [link.](http://stackoverflow.com/questions/1711916/find-the-corners-of-a-polygon-represented-by-a-region-mask)
 
