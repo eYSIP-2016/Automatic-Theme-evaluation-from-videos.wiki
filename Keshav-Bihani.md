@@ -12,7 +12,19 @@
 ### JUNE 07,2016
 ### JUNE 05,2016
 ### JUNE 04,2016
+Tried out different approaches to corner detection as specified on this [link].
+[Different approach for corner detection](http://stackoverflow.com/questions/1711916/find-the-corners-of-a-polygon-represented-by-a-region-mask)
+
 ### JUNE 03,2016
+With harris corner detection first of the problem is that we do not obtain exact four corners as it uses variation in the gradient in the image. More about this method can be found in the following links.
+
+[Logic of Harris Corner ](http://docs.opencv.org/2.4/doc/tutorials/features2d/trackingmotion/harris_detector/harris_detector.html)
+
+[Mathworks functions](http://in.mathworks.com/help/vision/ref/detectharrisfeatures.html)
+
+Then we resorted to some different techniques which we found on the following link
+[Different approach for corner detection](http://stackoverflow.com/questions/1711916/find-the-corners-of-a-polygon-represented-by-a-region-mask)
+
 ### JUNE 02,2016
 1.Next issue was that after thresholding the image the exterior was not smooth no matter how much erosion and dilation I did. Hence we needed some technique to find out coordinates of four corners of arena. So I tried using harris corner detection.
 ### JUNE 01,2016
