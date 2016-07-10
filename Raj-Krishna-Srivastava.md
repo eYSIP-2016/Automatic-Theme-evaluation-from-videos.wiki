@@ -1,9 +1,11 @@
 ### JUNE 18,2016
+
 ### JUNE 17,2016
-### JUNE 16,2016
-### JUNE 15,2016
+Trying to find equations of line from arena itself was very challenging sine some of the lines in arena were not visible due to reflections. Hence decided to extract path (black lines) from the input image and map it to homographed image.
+
 ### JUNE 14,2016
-### JUNE 13,2016
+To save computational time thought that instead of generating trace file and comparing pixels within a confined window why not try and find the difference of two images- Present frame and standard image of arena. This way all the pixels except that of robot will be set to zero. Then comparing the mean of the robot with equation of lines could tell us the error. But instead of saving time it is taking more time and isn't much of use.
+
 ### JUNE 12,2016
 Working on samples to show for presentation. Created Latex presentation.
 
