@@ -4,8 +4,12 @@
 ### JUNE 15,2016
 ### JUNE 14,2016
 ### JUNE 13,2016
+
 ### JUNE 12,2016
+Made Progress presentation.
+
 ### JUNE 11,2016
+Took sample runs to test code of corner detection from different angles. It is working fine with videos taken from above but in case the viewing angle is too low, there are problems. Sometimes markers are not visible. Sometimes some other pixels outside the arena is identified as marker. Need more robust method.
 
 ### JUNE 09,2016
 Problems persisted with RGB color space that were used by my partner for thresholding so I tried using Euclaedian LAB color space.This showed the degree of variation from red to yellow and yellow to green. So thresholding just white was difficult. But identifying the red markers were awesome.
