@@ -1,3 +1,11 @@
+### JUNE 30,2016
+Repeated testing of the code taking videos from different angles and different lightening conditions. Changing the camera distance checking the effect on audio processing and stuff.
+
+### JUNE 25,2016
+1. Led detection with difference in ROI.
+2. Position Detection of the Led Glow (picking and deposition.)
+3.Mapping with the box numbers.
+
 ### JUNE 21,2016
 1. Detection of numbers using OCR.
 2. Led detection via hue values, rgb values.
