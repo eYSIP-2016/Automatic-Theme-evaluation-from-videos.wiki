@@ -5,11 +5,17 @@
 ### JUNE 14,2016
 ### JUNE 13,2016
 ### JUNE 12,2016
+Working on samples to show for presentation. Created Latex presentation.
+
 ### JUNE 11,2016
+Working on path evaluation by different approach. Previously I manually drew lines. What if I provided equations of line, or tried to program it to identify the line, calculate its equation and then check if robot is following the the path or not.
+ 
 ### JUNE 10,2016
+Took Sample runs to test logic of my code. Problem of stable camera. Tried using handycam with tripod stand but that camera is not wideangle and sticking webcam on the ceiling does the trick for small portion of arena.
+
 ### JUNE 09,2016
-### JUNE 08,2016
-### JUNE 07,2016
+For the last 3 days have been trying to track the robot and generate trace file. I have predefined the path by drawing it on the image and am checking how much is the mean of the object deviating from the above marked path. On the verge of achieving first deliverable to see if a robot is following black/white line or not. 
+
 ### JUNE 06,2016
 Implemented mean shift algorithm on my own to identify the robot and track it.Mean Shift Algorithm tracks objects on the basis of the feature of an object. Features can be intensity, color, gradient, etc. In the initial frame the object is chosen. Now the histogram is obtained and we come up with a PDF from this histogram. Histogram basically gives the frequency of each of the pixel value. In the next frame we obtain the PDF of the same region and if the object has moved the PDF will not be exactly same. Now we use the Bhattacharyya Coefficient to check the similarity between the two PDFs any try to maximize the Bhattacharya Coefficient .Here we use mean shift which iteratively shifts the center of our ROI toward increasing Bhattacharya Coefficient until it reaches the maximum value. 
 
