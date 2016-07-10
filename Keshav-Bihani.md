@@ -1,3 +1,6 @@
+### JUNE 23,2016
+Studied different types of filter like butterworth filter,chebyshev filter with their differences and uses. Applied various filters on the input signal to filter out all sound except buzzer beeps. This is indicated in the module ampli.m
+
 ### JUNE 18,2016
 Started working on audio processing. Seperating audio from video files is bit of task. But audioread function reads it audio directly without having to seperate them. Moreover learnt about basics of audio processing, Time and frequency domain and their conversion procedure.
   
