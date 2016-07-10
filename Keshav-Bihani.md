@@ -1,3 +1,8 @@
+### JULY 02,2016
+Testing of code in different conditions along with different video types and stuff.
+### JUNE 27,2016
+Written a C Code to evaluate the log files generated from Matlab Code, taking into consideration different conditions like what if buzzer does not beep if led goes on and off, or what if end is not signalled by 5 sec buzzer, or what if robot does not follow the line(how much is the error) and different stuff.
+
 ### JUNE 23,2016
 Studied different types of filter like butterworth filter,chebyshev filter with their differences and uses. Applied various filters on the input signal to filter out all sound except buzzer beeps. This is indicated in the module ampli.m
 
