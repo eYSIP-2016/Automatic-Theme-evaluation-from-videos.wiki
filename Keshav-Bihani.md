@@ -12,8 +12,7 @@
 ### JUNE 07,2016
 ### JUNE 05,2016
 ### JUNE 04,2016
-Tried out different approaches to corner detection as specified on this [link].
-[Different approach for corner detection](http://stackoverflow.com/questions/1711916/find-the-corners-of-a-polygon-represented-by-a-region-mask)
+Tried out different approaches to corner detection as specified on this [link.](http://stackoverflow.com/questions/1711916/find-the-corners-of-a-polygon-represented-by-a-region-mask)
 
 ### JUNE 03,2016
 With harris corner detection first of the problem is that we do not obtain exact four corners as it uses variation in the gradient in the image. More about this method can be found in the following links.
